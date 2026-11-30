@@ -6,7 +6,7 @@
    "entry_id": "airbnb",
    "grade": "A",
    "reason": "clean across all scanners that ran, 122 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:48.105551+00:00",
+   "scanned_at": "2026-11-30T02:41:17.028523+00:00",
    "version": "0.3.0"
   },
   {
@@ -15,7 +15,7 @@
    "entry_id": "airtable-1",
    "grade": "A",
    "reason": "clean across all scanners that ran, 93 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:00.624027+00:00",
+   "scanned_at": "2026-11-30T02:40:43.628656+00:00",
    "version": "1.14.0"
   },
   {
@@ -27,7 +27,7 @@
    "entry_id": "amazon-alexa",
    "grade": "B",
    "reason": "0 medium, 2 low CVE(s) only",
-   "scanned_at": "2026-11-23T02:42:57.962564+00:00",
+   "scanned_at": "2026-11-30T02:43:20.031222+00:00",
    "version": ""
   },
   {
@@ -42,7 +42,7 @@
    "entry_id": "amazon-orders-personal",
    "grade": "C",
    "reason": "16 critical, 101 high, 68 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:52.399014+00:00",
+   "scanned_at": "2026-11-30T02:43:13.192616+00:00",
    "version": "a7817e489a81216a137203d3c4f8b7bc749e181c"
   },
   {
@@ -51,7 +51,7 @@
    "entry_id": "amazon-seller-sp-api",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information",
-   "scanned_at": "2026-11-23T02:42:50.638734+00:00",
+   "scanned_at": "2026-11-30T02:43:06.174748+00:00",
    "version": ""
   },
   {
@@ -65,7 +65,7 @@
    "entry_id": "amazon-shopping",
    "grade": "D",
    "reason": "4 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:58.649162+00:00",
+   "scanned_at": "2026-11-30T02:40:41.083378+00:00",
    "version": ""
   },
   {
@@ -74,7 +74,7 @@
    "entry_id": "amplitude",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:39:57.483030+00:00",
+   "scanned_at": "2026-11-30T02:39:32.593062+00:00",
    "version": "0.16.5"
   },
   {
@@ -83,7 +83,7 @@
    "entry_id": "anki",
    "grade": "A",
    "reason": "clean across all scanners that ran, 99 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:03.198900+00:00",
+   "scanned_at": "2026-11-30T02:40:43.787841+00:00",
    "version": "1.0.0"
   },
   {
@@ -92,7 +92,7 @@
    "entry_id": "ansible",
    "grade": "A",
    "reason": "clean across all scanners that ran, 43 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:05.190927+00:00",
+   "scanned_at": "2026-11-30T02:43:20.780326+00:00",
    "version": "1.0.1"
   },
   {
@@ -103,7 +103,7 @@
    "entry_id": "apache-superset",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:58.433655+00:00",
+   "scanned_at": "2026-11-30T02:39:35.902275+00:00",
    "version": "1.7.1"
   },
   {
@@ -112,7 +112,7 @@
    "entry_id": "apple-health",
    "grade": "A",
    "reason": "clean across all scanners that ran, 96 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:39.885538+00:00",
+   "scanned_at": "2026-11-30T02:40:20.204541+00:00",
    "version": "0.8.0"
   },
   {
@@ -126,7 +126,7 @@
    "entry_id": "apple-maps",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:42:55.252680+00:00",
+   "scanned_at": "2026-11-30T02:43:16.444361+00:00",
    "version": ""
   },
   {
@@ -135,7 +135,7 @@
    "entry_id": "apple-music",
    "grade": "A",
    "reason": "clean across all scanners that ran, 42 package(s) checked; 6 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:52.550875+00:00",
+   "scanned_at": "2026-11-30T02:43:18.531352+00:00",
    "version": "0.22.1"
   },
   {
@@ -144,7 +144,7 @@
    "entry_id": "apple-notes",
    "grade": "?",
    "reason": "not yet assessed: npm resolve: npm ERR! code EBADPLATFORM\nnpm ERR! notsup Unsupported platform for apple-notes-mcp@2.16.4: wanted {\"os\":\"d",
-   "scanned_at": "2026-11-23T02:40:55.434698+00:00",
+   "scanned_at": "2026-11-30T02:40:37.159315+00:00",
    "version": "2.16.4"
   },
   {
@@ -155,7 +155,7 @@
    "entry_id": "argocd",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:36.757179+00:00",
+   "scanned_at": "2026-11-30T02:40:14.640369+00:00",
    "version": "0.9.0"
   },
   {
@@ -169,7 +169,7 @@
    "entry_id": "arxiv",
    "grade": "C",
    "reason": "4 critical, 16 high, 14 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:50.596939+00:00",
+   "scanned_at": "2026-11-30T02:43:18.811406+00:00",
    "version": ""
   },
   {
@@ -178,7 +178,7 @@
    "entry_id": "asana",
    "grade": "A",
    "reason": "clean across all scanners that ran, 224 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:05.256929+00:00",
+   "scanned_at": "2026-11-30T02:40:47.713346+00:00",
    "version": "1.8.0"
   },
   {
@@ -191,7 +191,7 @@
    "entry_id": "astra-db",
    "grade": "C",
    "reason": "0 critical, 21 high, 23 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:46.836959+00:00",
+   "scanned_at": "2026-11-30T02:43:17.569186+00:00",
    "version": "1.3.4"
   },
   {
@@ -203,7 +203,7 @@
    "entry_id": "attio",
    "grade": "C",
    "reason": "0 critical, 7 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:20.163681+00:00",
+   "scanned_at": "2026-11-30T02:40:00.404813+00:00",
    "version": "1.7.0"
   },
   {
@@ -212,7 +212,7 @@
    "entry_id": "audible",
    "grade": "A",
    "reason": "clean across all scanners that ran, 93 package(s) checked; 5 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:51.721163+00:00",
+   "scanned_at": "2026-11-30T02:40:31.136388+00:00",
    "version": "1.0.1"
   },
   {
@@ -221,7 +221,7 @@
    "entry_id": "aws",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because awslabs-aws-diagram-mcp-server>=1.0.5 ",
-   "scanned_at": "2026-11-23T02:42:18.732381+00:00",
+   "scanned_at": "2026-11-30T02:42:29.141638+00:00",
    "version": "1.0.27"
   },
   {
@@ -230,7 +230,7 @@
    "entry_id": "aws-s3",
    "grade": "A",
    "reason": "clean across all scanners that ran, 50 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:23.587379+00:00",
+   "scanned_at": "2026-11-30T02:41:08.414136+00:00",
    "version": ""
   },
   {
@@ -239,7 +239,7 @@
    "entry_id": "azure",
    "grade": "A",
    "reason": "clean across all scanners that ran, 7 package(s) checked; 8 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:38.052734+00:00",
+   "scanned_at": "2026-11-30T02:40:15.162141+00:00",
    "version": "4.0.0-beta.6"
   },
   {
@@ -253,7 +253,7 @@
    "entry_id": "backblaze-b2",
    "grade": "D",
    "reason": "4 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:39:54.599219+00:00",
+   "scanned_at": "2026-11-30T02:39:32.971769+00:00",
    "version": "69a07cb9d6e7"
   },
   {
@@ -264,7 +264,7 @@
    "entry_id": "basecamp",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:19.102394+00:00",
+   "scanned_at": "2026-11-30T02:41:02.268505+00:00",
    "version": "1.6.0"
   },
   {
@@ -273,7 +273,7 @@
    "entry_id": "beehiiv",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:43:23.876206+00:00",
+   "scanned_at": "2026-11-30T02:43:17.939854+00:00",
    "version": "0.16.6"
   },
   {
@@ -287,7 +287,7 @@
    "entry_id": "bigcommerce",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:58.499418+00:00",
+   "scanned_at": "2026-11-30T02:40:40.124509+00:00",
    "version": ""
   },
   {
@@ -296,7 +296,7 @@
    "entry_id": "bigquery-1",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because the current Python version (3.12.16) d",
-   "scanned_at": "2026-11-23T02:41:22.906480+00:00",
+   "scanned_at": "2026-11-30T02:41:07.822765+00:00",
    "version": "0.3.3"
   },
   {
@@ -311,7 +311,7 @@
    "entry_id": "bilibili",
    "grade": "C",
    "reason": "20 critical, 110 high, 63 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:54.508573+00:00",
+   "scanned_at": "2026-11-30T02:43:19.222179+00:00",
    "version": ""
   },
   {
@@ -323,7 +323,7 @@
    "entry_id": "bitbucket",
    "grade": "C",
    "reason": "0 critical, 3 high, 2 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:25.356192+00:00",
+   "scanned_at": "2026-11-30T02:40:06.581121+00:00",
    "version": "5.0.6"
   },
   {
@@ -332,7 +332,7 @@
    "entry_id": "blender",
    "grade": "A",
    "reason": "clean across all scanners that ran, 31 package(s) checked",
-   "scanned_at": "2026-11-23T02:41:27.702964+00:00",
+   "scanned_at": "2026-11-30T02:41:14.367873+00:00",
    "version": "2.0.0"
   },
   {
@@ -344,7 +344,7 @@
    "entry_id": "bluesky",
    "grade": "C",
    "reason": "0 critical, 8 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:38.046567+00:00",
+   "scanned_at": "2026-11-30T02:41:12.789739+00:00",
    "version": "0.4.1"
   },
   {
@@ -355,7 +355,7 @@
    "entry_id": "booking-com",
    "grade": "C",
    "reason": "0 critical, 10 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:35.008745+00:00",
+   "scanned_at": "2026-11-30T02:43:23.229474+00:00",
    "version": ""
   },
   {
@@ -367,7 +367,7 @@
    "entry_id": "brave-search",
    "grade": "C",
    "reason": "0 critical, 8 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:50.179162+00:00",
+   "scanned_at": "2026-11-30T02:39:26.826912+00:00",
    "version": "2.1.4"
   },
   {
@@ -379,7 +379,7 @@
    "entry_id": "brex",
    "grade": "C",
    "reason": "0 critical, 7 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:52.703545+00:00",
+   "scanned_at": "2026-11-30T02:40:34.598438+00:00",
    "version": "0.4.0"
   },
   {
@@ -393,7 +393,7 @@
    "entry_id": "bruno",
    "grade": "D",
    "reason": "4 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:29.925966+00:00",
+   "scanned_at": "2026-11-30T02:40:09.914141+00:00",
    "version": "0.1.0"
   },
   {
@@ -402,7 +402,7 @@
    "entry_id": "buffer",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:43.630336+00:00",
+   "scanned_at": "2026-11-30T02:40:25.821310+00:00",
    "version": "0.16.6"
   },
   {
@@ -411,7 +411,7 @@
    "entry_id": "bulkpublish-hub",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-process-download-exec",
-   "scanned_at": "2026-11-23T02:41:59.951969+00:00",
+   "scanned_at": "2026-11-30T02:41:13.716926+00:00",
    "version": "1.53.0"
   },
   {
@@ -420,7 +420,7 @@
    "entry_id": "canva",
    "grade": "D",
    "reason": "3 strong malicious-code signal(s): threat-process-download-exec, threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:25.695083+00:00",
+   "scanned_at": "2026-11-30T02:40:08.544806+00:00",
    "version": "2.19.0"
   },
   {
@@ -429,7 +429,7 @@
    "entry_id": "cassandra",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:39:53.500760+00:00",
+   "scanned_at": "2026-11-30T02:39:30.537067+00:00",
    "version": "ebe20185c06e"
   },
   {
@@ -441,7 +441,7 @@
    "entry_id": "chroma",
    "grade": "C",
    "reason": "6 critical, 21 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:25.887283+00:00",
+   "scanned_at": "2026-11-30T02:41:12.829544+00:00",
    "version": "0.2.6"
   },
   {
@@ -453,7 +453,7 @@
    "entry_id": "circleci",
    "grade": "C",
    "reason": "0 critical, 1 high, 2 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:28.430225+00:00",
+   "scanned_at": "2026-11-30T02:40:11.805360+00:00",
    "version": "0.20.0"
   },
   {
@@ -464,7 +464,7 @@
    "entry_id": "clickhouse",
    "grade": "C",
    "reason": "0 critical, 0 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:25.160472+00:00",
+   "scanned_at": "2026-11-30T02:41:10.355352+00:00",
    "version": "0.7.0"
   },
   {
@@ -475,7 +475,7 @@
    "entry_id": "clickup",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:07.826557+00:00",
+   "scanned_at": "2026-11-30T02:40:49.614987+00:00",
    "version": "0.14.6"
   },
   {
@@ -488,7 +488,7 @@
    "entry_id": "cloudflare",
    "grade": "C",
    "reason": "0 critical, 15 high, 20 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:38.691805+00:00",
+   "scanned_at": "2026-11-30T02:40:19.603379+00:00",
    "version": "0.2.0"
   },
   {
@@ -497,7 +497,7 @@
    "entry_id": "cloudflare-workers",
    "grade": "A",
    "reason": "clean across all scanners that ran, 196 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:27.737037+00:00",
+   "scanned_at": "2026-11-30T02:40:09.142705+00:00",
    "version": "0.0.13"
   },
   {
@@ -508,21 +508,21 @@
    "entry_id": "cloudinary",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:39:55.845333+00:00",
+   "scanned_at": "2026-11-30T02:39:34.090882+00:00",
    "version": ""
   },
   {
    "cve_counts": {
-    "HIGH": 16,
+    "HIGH": 17,
     "LOW": 12,
-    "MEDIUM": 20,
-    "UNKNOWN": 60
+    "MEDIUM": 23,
+    "UNKNOWN": 62
    },
    "ecosystem": "go",
    "entry_id": "cockroachdb",
    "grade": "C",
-   "reason": "0 critical, 16 high, 20 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:28.562390+00:00",
+   "reason": "0 critical, 17 high, 23 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:24.578088+00:00",
    "version": "v0.1.0"
   },
   {
@@ -535,7 +535,7 @@
    "entry_id": "coda",
    "grade": "C",
    "reason": "0 critical, 25 high, 41 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:14.723171+00:00",
+   "scanned_at": "2026-11-30T02:40:57.634114+00:00",
    "version": "1.7.1"
   },
   {
@@ -544,7 +544,7 @@
    "entry_id": "codeberg",
    "grade": "A",
    "reason": "clean across all scanners that ran, 1 package(s) checked",
-   "scanned_at": "2026-11-23T02:41:26.437318+00:00",
+   "scanned_at": "2026-11-30T02:41:11.786830+00:00",
    "version": ""
   },
   {
@@ -557,7 +557,7 @@
    "entry_id": "coinbase",
    "grade": "C",
    "reason": "0 critical, 12 high, 17 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:15.583857+00:00",
+   "scanned_at": "2026-11-30T02:40:54.576950+00:00",
    "version": "0.2.0"
   },
   {
@@ -566,7 +566,7 @@
    "entry_id": "comfyui",
    "grade": "A",
    "reason": "clean across all scanners that ran, 29 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:29.682752+00:00",
+   "scanned_at": "2026-11-30T02:41:15.587140+00:00",
    "version": "0.10.0"
   },
   {
@@ -575,20 +575,20 @@
    "entry_id": "confluence",
    "grade": "A",
    "reason": "clean across all scanners that ran, 94 package(s) checked; 6 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:27.445404+00:00",
+   "scanned_at": "2026-11-30T02:40:07.904079+00:00",
    "version": "2.0.2"
   },
   {
    "cve_counts": {
-    "HIGH": 7,
-    "LOW": 2,
-    "MEDIUM": 4
+    "HIGH": 3,
+    "LOW": 1,
+    "MEDIUM": 2
    },
    "ecosystem": "npm",
    "entry_id": "consul",
    "grade": "C",
-   "reason": "0 critical, 7 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:57.267076+00:00",
+   "reason": "0 critical, 3 high, 2 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:15.399103+00:00",
    "version": "0.1.2"
   },
   {
@@ -602,7 +602,7 @@
    "entry_id": "crisp",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:39:52.283096+00:00",
+   "scanned_at": "2026-11-30T02:39:29.570149+00:00",
    "version": "2e850cef9f19"
   },
   {
@@ -611,7 +611,7 @@
    "entry_id": "cronometer",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because the current Python version (3.12.16) d",
-   "scanned_at": "2026-11-23T02:42:05.138793+00:00",
+   "scanned_at": "2026-11-30T02:41:17.198041+00:00",
    "version": "0.2.6"
   },
   {
@@ -620,7 +620,7 @@
    "entry_id": "customer-io",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:45.441353+00:00",
+   "scanned_at": "2026-11-30T02:40:26.290159+00:00",
    "version": "0.16.6"
   },
   {
@@ -632,7 +632,7 @@
    "entry_id": "datadog",
    "grade": "C",
    "reason": "0 critical, 8 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:38.923403+00:00",
+   "scanned_at": "2026-11-30T02:40:20.076002+00:00",
    "version": "1.8.0"
   },
   {
@@ -645,7 +645,7 @@
    "entry_id": "dbt",
    "grade": "C",
    "reason": "0 critical, 6 high, 8 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:20.793849+00:00",
+   "scanned_at": "2026-11-30T02:41:06.605722+00:00",
    "version": "2.10.1"
   },
   {
@@ -654,7 +654,7 @@
    "entry_id": "deepgram",
    "grade": "A",
    "reason": "clean across all scanners that ran, 29 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:18.356657+00:00",
+   "scanned_at": "2026-11-30T02:41:01.683482+00:00",
    "version": "0.1.1"
   },
   {
@@ -667,7 +667,7 @@
    "entry_id": "desktop-commander",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:39:59.421819+00:00",
+   "scanned_at": "2026-11-30T02:39:38.758173+00:00",
    "version": "0.3.3"
   },
   {
@@ -680,7 +680,7 @@
    "entry_id": "discord-dms",
    "grade": "C",
    "reason": "0 critical, 25 high, 26 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:42.553203+00:00",
+   "scanned_at": "2026-11-30T02:39:18.502418+00:00",
    "version": "39622af0333b"
   },
   {
@@ -691,7 +691,7 @@
    "entry_id": "docker",
    "grade": "B",
    "reason": "0 medium, 3 low CVE(s) only",
-   "scanned_at": "2026-11-23T02:39:43.095775+00:00",
+   "scanned_at": "2026-11-30T02:39:17.472909+00:00",
    "version": "0.3.0"
   },
   {
@@ -700,7 +700,7 @@
    "entry_id": "doordash",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:40:57.868321+00:00",
+   "scanned_at": "2026-11-30T02:40:39.556957+00:00",
    "version": ""
   },
   {
@@ -709,7 +709,7 @@
    "entry_id": "dropbox",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-process-download-exec",
-   "scanned_at": "2026-11-23T02:40:19.394463+00:00",
+   "scanned_at": "2026-11-30T02:39:58.306874+00:00",
    "version": "1.0.0"
   },
   {
@@ -717,8 +717,8 @@
    "ecosystem": "pypi",
    "entry_id": "duckdb",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 65 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:24.593078+00:00",
+   "reason": "clean across all scanners that ran, 64 package(s) checked; 3 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:41:09.063628+00:00",
    "version": "1.1.0"
   },
   {
@@ -727,7 +727,7 @@
    "entry_id": "duckduckgo",
    "grade": "A",
    "reason": "clean across all scanners that ran, 93 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:16.265223+00:00",
+   "scanned_at": "2026-11-30T02:40:58.892819+00:00",
    "version": "1.0.1"
   },
   {
@@ -739,7 +739,7 @@
    "entry_id": "dynamodb",
    "grade": "C",
    "reason": "0 critical, 14 high, 13 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:02.052773+00:00",
+   "scanned_at": "2026-11-30T02:42:27.145259+00:00",
    "version": "2.1.10"
   },
   {
@@ -750,7 +750,7 @@
    "entry_id": "ebay",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:23.411044+00:00",
+   "scanned_at": "2026-11-30T02:41:07.344939+00:00",
    "version": "2.0.4"
   },
   {
@@ -759,7 +759,7 @@
    "entry_id": "element-matrix",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:39:42.289428+00:00",
+   "scanned_at": "2026-11-30T02:39:17.044259+00:00",
    "version": "88719f4da7d3"
   },
   {
@@ -768,7 +768,7 @@
    "entry_id": "elevenlabs-1",
    "grade": "A",
    "reason": "clean across all scanners that ran, 49 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:48.999841+00:00",
+   "scanned_at": "2026-11-30T02:41:13.357398+00:00",
    "version": "0.12.2"
   },
   {
@@ -777,7 +777,7 @@
    "entry_id": "emby",
    "grade": "?",
    "reason": "not yet assessed: git clone: fatal: could not read Username for 'https://github.com': No such device or address",
-   "scanned_at": "2026-11-23T02:42:05.637229+00:00",
+   "scanned_at": "2026-11-30T02:41:19.711645+00:00",
    "version": ""
   },
   {
@@ -786,7 +786,7 @@
    "entry_id": "evernote",
    "grade": "A",
    "reason": "clean across all scanners that ran, 167 package(s) checked; 10 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:09.556413+00:00",
+   "scanned_at": "2026-11-30T02:40:53.512729+00:00",
    "version": "2.0.0"
   },
   {
@@ -798,7 +798,7 @@
    "entry_id": "exa",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:41:19.571107+00:00",
+   "scanned_at": "2026-11-30T02:41:03.195639+00:00",
    "version": "3.4.3"
   },
   {
@@ -807,7 +807,7 @@
    "entry_id": "excalidraw",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:23.889211+00:00",
+   "scanned_at": "2026-11-30T02:40:04.797028+00:00",
    "version": "0.16.6"
   },
   {
@@ -816,7 +816,7 @@
    "entry_id": "facebook",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because the current Python version (3.12.16) d",
-   "scanned_at": "2026-11-23T02:41:04.295130+00:00",
+   "scanned_at": "2026-11-30T02:40:46.050374+00:00",
    "version": "0.1.0"
   },
   {
@@ -824,8 +824,8 @@
    "ecosystem": "git",
    "entry_id": "feedly",
    "grade": "?",
-   "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:42:43.057222+00:00",
+   "reason": "not yet assessed: git clone: fatal: unable to access 'https://github.com/c0ffee0wl/feedly-mcp-server.git/': Could not resolve host: github.com",
+   "scanned_at": "2026-11-30T02:42:01.049463+00:00",
    "version": "32eae0a6f085"
   },
   {
@@ -834,7 +834,7 @@
    "entry_id": "fetch",
    "grade": "A",
    "reason": "clean across all scanners that ran, 46 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:41.715942+00:00",
+   "scanned_at": "2026-11-30T02:39:16.924103+00:00",
    "version": ""
   },
   {
@@ -849,20 +849,20 @@
    "entry_id": "ffmpeg",
    "grade": "D",
    "reason": "31 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:28.535076+00:00",
+   "scanned_at": "2026-11-30T02:41:16.934087+00:00",
    "version": "905549bab29c"
   },
   {
    "cve_counts": {
-    "HIGH": 64,
+    "HIGH": 68,
     "LOW": 5,
     "MEDIUM": 39
    },
    "ecosystem": "pypi",
    "entry_id": "fhir-mychart-epic-cerner",
    "grade": "C",
-   "reason": "0 critical, 64 high, 39 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:37.611445+00:00",
+   "reason": "0 critical, 68 high, 39 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:38.634966+00:00",
    "version": "0.11.0"
   },
   {
@@ -871,7 +871,7 @@
    "entry_id": "figma",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:25.391182+00:00",
+   "scanned_at": "2026-11-30T02:40:04.903666+00:00",
    "version": "0.16.6"
   },
   {
@@ -880,7 +880,7 @@
    "entry_id": "filesystem",
    "grade": "A",
    "reason": "clean across all scanners that ran, 9 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:48.889578+00:00",
+   "scanned_at": "2026-11-30T02:39:24.845993+00:00",
    "version": "2.2.0"
   },
   {
@@ -892,7 +892,7 @@
    "entry_id": "firebase",
    "grade": "C",
    "reason": "0 critical, 1 high, 1 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:29.765054+00:00",
+   "scanned_at": "2026-11-30T02:40:10.195213+00:00",
    "version": "1.4.9"
   },
   {
@@ -903,7 +903,7 @@
    "entry_id": "firecrawl",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:17.041260+00:00",
+   "scanned_at": "2026-11-30T02:41:00.648550+00:00",
    "version": "3.39.0"
   },
   {
@@ -912,7 +912,7 @@
    "entry_id": "fitbit",
    "grade": "A",
    "reason": "clean across all scanners that ran, 128 package(s) checked; 8 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:39.957528+00:00",
+   "scanned_at": "2026-11-30T02:40:20.911375+00:00",
    "version": "0.7.0"
   },
   {
@@ -923,7 +923,7 @@
    "entry_id": "fivetran",
    "grade": "C",
    "reason": "2 critical, 0 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:19.494958+00:00",
+   "scanned_at": "2026-11-30T02:41:03.244383+00:00",
    "version": "v0.5.1"
   },
   {
@@ -932,7 +932,7 @@
    "entry_id": "flux-black-forest-labs",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:39:50.849708+00:00",
+   "scanned_at": "2026-11-30T02:39:27.935835+00:00",
    "version": "0.16.5"
   },
   {
@@ -943,7 +943,7 @@
    "entry_id": "fly-io",
    "grade": "B",
    "reason": "0 medium, 61 low CVE(s) only",
-   "scanned_at": "2026-11-23T02:43:27.319256+00:00",
+   "scanned_at": "2026-11-30T02:43:23.723108+00:00",
    "version": "25b36d9263a7"
   },
   {
@@ -957,7 +957,7 @@
    "entry_id": "freshbooks",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:33.188933+00:00",
+   "scanned_at": "2026-11-30T02:40:13.597366+00:00",
    "version": ""
   },
   {
@@ -966,7 +966,7 @@
    "entry_id": "freshdesk",
    "grade": "A",
    "reason": "clean across all scanners that ran, 43 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:23.073267+00:00",
+   "scanned_at": "2026-11-30T02:41:06.204354+00:00",
    "version": "1.2.0"
   },
   {
@@ -978,7 +978,7 @@
    "entry_id": "freshservice",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:16.327535+00:00",
+   "scanned_at": "2026-11-30T02:40:08.006490+00:00",
    "version": "0.3.0"
   },
   {
@@ -987,7 +987,7 @@
    "entry_id": "garmin-connect",
    "grade": "A",
    "reason": "clean across all scanners that ran, 112 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:40.620058+00:00",
+   "scanned_at": "2026-11-30T02:40:21.894466+00:00",
    "version": "0.4.0"
   },
   {
@@ -1001,7 +1001,7 @@
    "entry_id": "gcp",
    "grade": "D",
    "reason": "4 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:25.824097+00:00",
+   "scanned_at": "2026-11-30T02:43:17.349450+00:00",
    "version": "1.0.2"
   },
   {
@@ -1010,7 +1010,7 @@
    "entry_id": "git",
    "grade": "A",
    "reason": "clean across all scanners that ran, 32 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:40.864322+00:00",
+   "scanned_at": "2026-11-30T02:39:15.791209+00:00",
    "version": "2026.11.4"
   },
   {
@@ -1022,7 +1022,7 @@
    "entry_id": "gitea",
    "grade": "C",
    "reason": "0 critical, 8 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:29.149577+00:00",
+   "scanned_at": "2026-11-30T02:39:57.751581+00:00",
    "version": "0.0.10"
   },
   {
@@ -1035,7 +1035,7 @@
    "entry_id": "github",
    "grade": "C",
    "reason": "0 critical, 1 high, 1 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:40.765689+00:00",
+   "scanned_at": "2026-11-30T02:39:16.031324+00:00",
    "version": "v2.1.0"
   },
   {
@@ -1043,8 +1043,8 @@
    "ecosystem": "pypi",
    "entry_id": "gitlab",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 65 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:07.066885+00:00",
+   "reason": "clean across all scanners that ran, 64 package(s) checked; 4 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:39:44.890194+00:00",
    "version": "0.24.0"
   },
   {
@@ -1057,7 +1057,7 @@
    "entry_id": "gmail",
    "grade": "C",
    "reason": "0 critical, 18 high, 26 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:10.481767+00:00",
+   "scanned_at": "2026-11-30T02:39:49.061938+00:00",
    "version": "1.7.4"
   },
   {
@@ -1066,7 +1066,7 @@
    "entry_id": "google-analytics-ga4",
    "grade": "A",
    "reason": "clean across all scanners that ran, 64 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:20.957754+00:00",
+   "scanned_at": "2026-11-30T02:41:03.617672+00:00",
    "version": "1.1.0"
   },
   {
@@ -1077,7 +1077,7 @@
    "entry_id": "google-calendar",
    "grade": "C",
    "reason": "0 critical, 0 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:07.304619+00:00",
+   "scanned_at": "2026-11-30T02:40:51.403478+00:00",
    "version": "2.8.1"
   },
   {
@@ -1089,7 +1089,7 @@
    "entry_id": "google-chat",
    "grade": "C",
    "reason": "0 critical, 16 high, 12 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:20.881540+00:00",
+   "scanned_at": "2026-11-30T02:41:07.624806+00:00",
    "version": "6abf4f1590c6"
   },
   {
@@ -1101,7 +1101,7 @@
    "entry_id": "google-drive",
    "grade": "C",
    "reason": "0 critical, 4 high, 3 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:20.899276+00:00",
+   "scanned_at": "2026-11-30T02:40:00.929188+00:00",
    "version": "2025.1.14"
   },
   {
@@ -1113,20 +1113,20 @@
    "entry_id": "google-maps",
    "grade": "C",
    "reason": "0 critical, 3 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:04.037212+00:00",
+   "scanned_at": "2026-11-30T02:41:17.905543+00:00",
    "version": "0.0.69"
   },
   {
    "cve_counts": {
-    "HIGH": 4,
-    "LOW": 3,
-    "MEDIUM": 12
+    "HIGH": 11,
+    "LOW": 9,
+    "MEDIUM": 32
    },
    "ecosystem": "git",
    "entry_id": "google-photos",
    "grade": "C",
-   "reason": "0 critical, 4 high, 12 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:27.871854+00:00",
+   "reason": "0 critical, 11 high, 32 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:22.717469+00:00",
    "version": ""
   },
   {
@@ -1140,7 +1140,7 @@
    "entry_id": "google-search",
    "grade": "C",
    "reason": "14 critical, 46 high, 50 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:53.580490+00:00",
+   "scanned_at": "2026-11-30T02:40:36.109331+00:00",
    "version": ""
   },
   {
@@ -1148,8 +1148,8 @@
    "ecosystem": "pypi",
    "entry_id": "google-workspace",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 89 package(s) checked; 7 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:54.525519+00:00",
+   "reason": "clean across all scanners that ran, 88 package(s) checked; 7 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:19.494530+00:00",
    "version": "2.4.1"
   },
   {
@@ -1158,7 +1158,7 @@
    "entry_id": "grafana",
    "grade": "A",
    "reason": "clean across all scanners that ran, 1 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:46.404693+00:00",
+   "scanned_at": "2026-11-30T02:39:30.444472+00:00",
    "version": "2.2.0"
   },
   {
@@ -1170,7 +1170,7 @@
    "entry_id": "gtfs-transit-mta-caltrain",
    "grade": "C",
    "reason": "0 critical, 0 high, 8 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:31.274239+00:00",
+   "scanned_at": "2026-11-30T02:43:23.796189+00:00",
    "version": ""
   },
   {
@@ -1179,7 +1179,7 @@
    "entry_id": "hacker-news",
    "grade": "A",
    "reason": "clean across all scanners that ran, 41 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:55.078637+00:00",
+   "scanned_at": "2026-11-30T02:43:21.719577+00:00",
    "version": ""
   },
   {
@@ -1191,7 +1191,7 @@
    "entry_id": "helm",
    "grade": "C",
    "reason": "0 critical, 3 high, 30 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:40.395484+00:00",
+   "scanned_at": "2026-11-30T02:40:21.381818+00:00",
    "version": "4.2.1"
   },
   {
@@ -1200,7 +1200,7 @@
    "entry_id": "home-assistant",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because the current Python version (3.12.16) d",
-   "scanned_at": "2026-11-23T02:42:56.671302+00:00",
+   "scanned_at": "2026-11-30T02:43:49.651495+00:00",
    "version": "8.7.0"
   },
   {
@@ -1209,7 +1209,7 @@
    "entry_id": "hubspot-1",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:43:25.809107+00:00",
+   "scanned_at": "2026-11-30T02:43:19.734663+00:00",
    "version": "0.16.6"
   },
   {
@@ -1220,16 +1220,20 @@
    "entry_id": "hugging-face",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-process-download-exec",
-   "scanned_at": "2026-11-23T02:40:01.898327+00:00",
+   "scanned_at": "2026-11-30T02:39:40.561167+00:00",
    "version": "0.4.34"
   },
   {
-   "cve_counts": {},
+   "cve_counts": {
+    "CRITICAL": 4,
+    "HIGH": 25,
+    "MEDIUM": 27
+   },
    "ecosystem": "git",
    "entry_id": "ikea-dirigera",
-   "grade": "?",
-   "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nScanned <work-dir> file and fou",
-   "scanned_at": "2026-11-23T02:42:35.943308+00:00",
+   "grade": "C",
+   "reason": "4 critical, 25 high, 27 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:41:19.325896+00:00",
    "version": ""
   },
   {
@@ -1243,7 +1247,7 @@
    "entry_id": "imdb",
    "grade": "C",
    "reason": "6 critical, 39 high, 33 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:33.823563+00:00",
+   "scanned_at": "2026-11-30T02:41:22.439803+00:00",
    "version": "05785b49a1ba"
   },
   {
@@ -1252,7 +1256,7 @@
    "entry_id": "imessage",
    "grade": "?",
    "reason": "not yet assessed: npm resolve: npm WARN EBADENGINE Unsupported engine {\nnpm WARN EBADENGINE   package: 'imessage-mcp@3.3.2',\nnpm WARN EBAD",
-   "scanned_at": "2026-11-23T02:39:53.075877+00:00",
+   "scanned_at": "2026-11-30T02:39:29.556594+00:00",
    "version": "3.3.2"
   },
   {
@@ -1260,13 +1264,13 @@
     "CRITICAL": 2,
     "HIGH": 17,
     "LOW": 24,
-    "MEDIUM": 54
+    "MEDIUM": 119
    },
    "ecosystem": "container",
    "entry_id": "immich",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:26.433082+00:00",
+   "scanned_at": "2026-11-30T02:43:22.424765+00:00",
    "version": "ghcr.io/barryw/immichmcp:v3.3.5"
   },
   {
@@ -1275,7 +1279,7 @@
    "entry_id": "instacart",
    "grade": "A",
    "reason": "clean across all scanners that ran, 6 package(s) checked; 5 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:26.002176+00:00",
+   "scanned_at": "2026-11-30T02:41:10.055407+00:00",
    "version": "0.3.0"
   },
   {
@@ -1284,7 +1288,7 @@
    "entry_id": "instagram",
    "grade": "A",
    "reason": "clean across all scanners that ran, 58 package(s) checked; 5 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:27.738060+00:00",
+   "scanned_at": "2026-11-30T02:43:22.855473+00:00",
    "version": "1.3.5"
   },
   {
@@ -1298,7 +1302,7 @@
    "entry_id": "instapaper",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:31.712803+00:00",
+   "scanned_at": "2026-11-30T02:43:21.100719+00:00",
    "version": ""
   },
   {
@@ -1307,7 +1311,7 @@
    "entry_id": "intercom-1",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:43.943201+00:00",
+   "scanned_at": "2026-11-30T02:40:26.910629+00:00",
    "version": "0.16.6"
   },
   {
@@ -1316,7 +1320,7 @@
    "entry_id": "intercom-local",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:40:26.082407+00:00",
+   "scanned_at": "2026-11-30T02:40:06.579522+00:00",
    "version": ""
   },
   {
@@ -1325,7 +1329,7 @@
    "entry_id": "iterable",
    "grade": "A",
    "reason": "clean across all scanners that ran, 208 package(s) checked; 5 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:49.183991+00:00",
+   "scanned_at": "2026-11-30T02:40:35.293126+00:00",
    "version": "1.9.1"
   },
   {
@@ -1333,8 +1337,8 @@
    "ecosystem": "pypi",
    "entry_id": "jellyfin",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 73 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:53.338578+00:00",
+   "reason": "clean across all scanners that ran, 72 package(s) checked; 2 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:16.491056+00:00",
    "version": "2.3.8"
   },
   {
@@ -1343,7 +1347,7 @@
    "entry_id": "jira",
    "grade": "A",
    "reason": "clean across all scanners that ran, 99 package(s) checked; 7 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:31.022326+00:00",
+   "scanned_at": "2026-11-30T02:40:09.296753+00:00",
    "version": "3.3.0"
   },
   {
@@ -1357,7 +1361,7 @@
    "entry_id": "kakaotalk",
    "grade": "C",
    "reason": "4 critical, 50 high, 24 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:21.480240+00:00",
+   "scanned_at": "2026-11-30T02:41:03.707582+00:00",
    "version": "896a049eba91"
   },
   {
@@ -1371,7 +1375,7 @@
    "entry_id": "keepa-price-tracker",
    "grade": "C",
    "reason": "3 critical, 62 high, 56 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:53.092050+00:00",
+   "scanned_at": "2026-11-30T02:43:13.076149+00:00",
    "version": ""
   },
   {
@@ -1379,8 +1383,8 @@
    "ecosystem": "git",
    "entry_id": "kindle",
    "grade": "?",
-   "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:42:43.238659+00:00",
+   "reason": "not yet assessed: git clone: fatal: unable to access 'https://github.com/wahiggins3/send-to-kindle-mcp.git/': Could not resolve host: github.com",
+   "scanned_at": "2026-11-30T02:41:53.901147+00:00",
    "version": ""
   },
   {
@@ -1389,7 +1393,7 @@
    "entry_id": "kit-formerly-convertkit",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:45.561930+00:00",
+   "scanned_at": "2026-11-30T02:40:28.647699+00:00",
    "version": "0.16.6"
   },
   {
@@ -1398,7 +1402,7 @@
    "entry_id": "klaviyo",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because the current Python version (3.12.16) d",
-   "scanned_at": "2026-11-23T02:40:27.692322+00:00",
+   "scanned_at": "2026-11-30T02:40:08.136742+00:00",
    "version": "0.4.2"
   },
   {
@@ -1410,7 +1414,7 @@
    "entry_id": "kubernetes",
    "grade": "C",
    "reason": "0 critical, 3 high, 30 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:56.115866+00:00",
+   "scanned_at": "2026-11-30T02:39:33.736630+00:00",
    "version": "4.2.1"
   },
   {
@@ -1419,19 +1423,19 @@
    "entry_id": "kustomer",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:17.226222+00:00",
+   "scanned_at": "2026-11-30T02:39:57.848986+00:00",
    "version": "0.16.5"
   },
   {
    "cve_counts": {
-    "HIGH": 6,
-    "MEDIUM": 13
+    "HIGH": 2,
+    "MEDIUM": 7
    },
    "ecosystem": "npm",
    "entry_id": "lancedb",
    "grade": "C",
-   "reason": "0 critical, 6 high, 13 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:55.383817+00:00",
+   "reason": "0 critical, 2 high, 7 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:14.629284+00:00",
    "version": "0.2.2"
   },
   {
@@ -1440,7 +1444,7 @@
    "entry_id": "last-fm",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:50.978388+00:00",
+   "scanned_at": "2026-11-30T02:40:33.215992+00:00",
    "version": "0.16.6"
   },
   {
@@ -1449,7 +1453,7 @@
    "entry_id": "launchdarkly",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:12.495899+00:00",
+   "scanned_at": "2026-11-30T02:39:50.603994+00:00",
    "version": "0.7.2"
   },
   {
@@ -1463,7 +1467,7 @@
    "entry_id": "letterboxd",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:35.673485+00:00",
+   "scanned_at": "2026-11-30T02:42:32.910052+00:00",
    "version": ""
   },
   {
@@ -1477,7 +1481,7 @@
    "entry_id": "lifx",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:24.898295+00:00",
+   "scanned_at": "2026-11-30T02:40:05.945507+00:00",
    "version": ""
   },
   {
@@ -1490,7 +1494,7 @@
    "entry_id": "line",
    "grade": "C",
    "reason": "0 critical, 7 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:18.893806+00:00",
+   "scanned_at": "2026-11-30T02:39:51.988419+00:00",
    "version": "0.5.0"
   },
   {
@@ -1499,7 +1503,7 @@
    "entry_id": "linear",
    "grade": "A",
    "reason": "clean across all scanners that ran, 105 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:31.236844+00:00",
+   "scanned_at": "2026-11-30T02:40:12.029571+00:00",
    "version": "1.2.0"
   },
   {
@@ -1507,8 +1511,8 @@
    "ecosystem": "pypi",
    "entry_id": "linkedin",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 74 package(s) checked; 10 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:30.485358+00:00",
+   "reason": "clean across all scanners that ran, 73 package(s) checked; 10 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:41.629707+00:00",
    "version": ""
   },
   {
@@ -1517,7 +1521,7 @@
    "entry_id": "logseq",
    "grade": "A",
    "reason": "clean across all scanners that ran, 94 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:08.909431+00:00",
+   "scanned_at": "2026-11-30T02:40:49.219880+00:00",
    "version": "0.8.1"
   },
   {
@@ -1531,7 +1535,7 @@
    "entry_id": "loom",
    "grade": "C",
    "reason": "13 critical, 29 high, 46 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:26.625274+00:00",
+   "scanned_at": "2026-11-30T02:41:10.136734+00:00",
    "version": "9d5f0ce5bfad"
   },
   {
@@ -1540,7 +1544,7 @@
    "entry_id": "loops",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:45.897316+00:00",
+   "scanned_at": "2026-11-30T02:40:28.454960+00:00",
    "version": "0.16.6"
   },
   {
@@ -1549,7 +1553,7 @@
    "entry_id": "mailchimp",
    "grade": "A",
    "reason": "clean across all scanners that ran, 41 package(s) checked",
-   "scanned_at": "2026-11-23T02:42:52.104292+00:00",
+   "scanned_at": "2026-11-30T02:43:26.941700+00:00",
    "version": "1.2.0"
   },
   {
@@ -1558,7 +1562,7 @@
    "entry_id": "mailgun",
    "grade": "A",
    "reason": "clean across all scanners that ran, 95 package(s) checked; 5 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:49.044159+00:00",
+   "scanned_at": "2026-11-30T02:40:31.329628+00:00",
    "version": "2.3.1"
   },
   {
@@ -1566,17 +1570,17 @@
    "ecosystem": "pypi",
    "entry_id": "mattermost",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 70 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:21.380368+00:00",
+   "reason": "clean across all scanners that ran, 69 package(s) checked; 1 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:41:04.614677+00:00",
    "version": "2.4.8"
   },
   {
    "cve_counts": {},
    "ecosystem": "pypi",
    "entry_id": "meilisearch",
-   "grade": "?",
-   "reason": "partially scanned, not graded: osv-scanner: Scanning dir <work-dir>\nFailed to resolve gitignore for <work-dir>: Rel: ca",
-   "scanned_at": "2026-11-23T02:43:28.376104+00:00",
+   "grade": "A",
+   "reason": "clean across all scanners that ran, 37 package(s) checked; 1 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:30.187886+00:00",
    "version": "0.7.0"
   },
   {
@@ -1585,7 +1589,7 @@
    "entry_id": "memory",
    "grade": "A",
    "reason": "clean across all scanners that ran, 4 package(s) checked; 6 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:48.787158+00:00",
+   "scanned_at": "2026-11-30T02:39:24.977430+00:00",
    "version": "2.1.0"
   },
   {
@@ -1597,7 +1601,7 @@
    "entry_id": "metabase",
    "grade": "C",
    "reason": "0 critical, 3 high, 2 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:06.752469+00:00",
+   "scanned_at": "2026-11-30T02:39:41.494990+00:00",
    "version": "2.2.0"
   },
   {
@@ -1606,7 +1610,7 @@
    "entry_id": "microsoft-365-hub",
    "grade": "A",
    "reason": "clean across all scanners that ran, 205 package(s) checked; 7 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:10.133130+00:00",
+   "scanned_at": "2026-11-30T02:39:58.853990+00:00",
    "version": "0.182.2"
   },
   {
@@ -1615,7 +1619,7 @@
    "entry_id": "microsoft-teams-standalone",
    "grade": "A",
    "reason": "clean across all scanners that ran, 220 package(s) checked; 6 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:33.844852+00:00",
+   "scanned_at": "2026-11-30T02:43:31.419441+00:00",
    "version": "1.0.1"
   },
   {
@@ -1629,7 +1633,7 @@
    "entry_id": "milvus",
    "grade": "C",
    "reason": "21 critical, 63 high, 66 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:57.015754+00:00",
+   "scanned_at": "2026-11-30T02:43:25.009490+00:00",
    "version": ""
   },
   {
@@ -1641,7 +1645,7 @@
    "entry_id": "minio",
    "grade": "C",
    "reason": "0 critical, 3 high, 8 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:20.589897+00:00",
+   "scanned_at": "2026-11-30T02:39:59.989561+00:00",
    "version": "0.1.0"
   },
   {
@@ -1652,7 +1656,7 @@
    "entry_id": "miro",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:26.105447+00:00",
+   "scanned_at": "2026-11-30T02:40:07.189793+00:00",
    "version": "1.0.11"
   },
   {
@@ -1663,21 +1667,16 @@
    "entry_id": "mixpanel",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:59.233308+00:00",
+   "scanned_at": "2026-11-30T02:39:35.868042+00:00",
    "version": "1.0.2"
   },
   {
-   "cve_counts": {
-    "CRITICAL": 6,
-    "HIGH": 72,
-    "LOW": 16,
-    "MEDIUM": 53
-   },
+   "cve_counts": {},
    "ecosystem": "git",
    "entry_id": "monarch-money",
-   "grade": "C",
-   "reason": "6 critical, 72 high, 53 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:48.907847+00:00",
+   "grade": "?",
+   "reason": "not yet assessed: git clone: fatal: unable to access 'https://github.com/colvint/monarch-money-mcp.git/': Could not resolve host: github.com",
+   "scanned_at": "2026-11-30T02:42:48.699599+00:00",
    "version": ""
   },
   {
@@ -1689,7 +1688,7 @@
    "entry_id": "monday-com",
    "grade": "C",
    "reason": "0 critical, 12 high, 22 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:14.962896+00:00",
+   "scanned_at": "2026-11-30T02:40:56.575266+00:00",
    "version": "3.3.1"
   },
   {
@@ -1701,7 +1700,7 @@
    "entry_id": "mongodb",
    "grade": "C",
    "reason": "0 critical, 2 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:28.772790+00:00",
+   "scanned_at": "2026-11-30T02:40:06.162097+00:00",
    "version": "3.3.0"
   },
   {
@@ -1713,7 +1712,7 @@
    "entry_id": "mongodb-atlas",
    "grade": "C",
    "reason": "0 critical, 2 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:17.877615+00:00",
+   "scanned_at": "2026-11-30T02:42:30.530758+00:00",
    "version": "3.3.0"
   },
   {
@@ -1727,7 +1726,7 @@
    "entry_id": "myfitnesspal",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:42:57.872021+00:00",
+   "scanned_at": "2026-11-30T02:43:20.652701+00:00",
    "version": ""
   },
   {
@@ -1736,7 +1735,7 @@
    "entry_id": "mysql",
    "grade": "A",
    "reason": "clean across all scanners that ran, 31 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:25.582700+00:00",
+   "scanned_at": "2026-11-30T02:41:11.183266+00:00",
    "version": "0.4.5"
   },
   {
@@ -1749,22 +1748,22 @@
    "entry_id": "neo4j",
    "grade": "D",
    "reason": "3 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:26.610523+00:00",
+   "scanned_at": "2026-11-30T02:41:13.897151+00:00",
    "version": "0.6.0"
   },
   {
    "cve_counts": {
     "CRITICAL": 35,
-    "HIGH": 382,
+    "HIGH": 390,
     "LOW": 55,
-    "MEDIUM": 308,
+    "MEDIUM": 309,
     "UNKNOWN": 12
    },
    "ecosystem": "git",
    "entry_id": "nest-protect",
    "grade": "D",
    "reason": "35 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:42:06.893488+00:00",
+   "scanned_at": "2026-11-30T02:41:27.915009+00:00",
    "version": "f066a3b25bda"
   },
   {
@@ -1777,22 +1776,16 @@
    "entry_id": "netlify",
    "grade": "C",
    "reason": "0 critical, 21 high, 8 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:35.010429+00:00",
+   "scanned_at": "2026-11-30T02:40:16.383217+00:00",
    "version": "1.21.0"
   },
   {
-   "cve_counts": {
-    "CRITICAL": 10,
-    "HIGH": 43,
-    "LOW": 10,
-    "MEDIUM": 47,
-    "UNKNOWN": 1
-   },
+   "cve_counts": {},
    "ecosystem": "git",
    "entry_id": "new-york-times",
-   "grade": "C",
-   "reason": "10 critical, 43 high, 47 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:19.559466+00:00",
+   "grade": "?",
+   "reason": "not yet assessed: git clone: fatal: unable to access 'https://github.com/jeffmm/nytimes-mcp.git/': Could not resolve host: github.com",
+   "scanned_at": "2026-11-30T02:42:33.044773+00:00",
    "version": "af6ca850bc4b"
   },
   {
@@ -1801,7 +1794,7 @@
    "entry_id": "news-api-newsapi-org",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information",
-   "scanned_at": "2026-11-23T02:40:30.633308+00:00",
+   "scanned_at": "2026-11-30T02:40:11.015408+00:00",
    "version": "388e3b00ce19"
   },
   {
@@ -1810,7 +1803,7 @@
    "entry_id": "newsapi-ai-eventregistry",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:43:29.975857+00:00",
+   "scanned_at": "2026-11-30T02:43:20.419143+00:00",
    "version": "2.3.0"
   },
   {
@@ -1824,7 +1817,7 @@
    "entry_id": "noaa-ncei-climate-archive",
    "grade": "C",
    "reason": "4 critical, 18 high, 19 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:55.171191+00:00",
+   "scanned_at": "2026-11-30T02:43:18.817270+00:00",
    "version": "ba38e524ae89653c6129cfbc8523415b3266a216"
   },
   {
@@ -1833,7 +1826,7 @@
    "entry_id": "notion",
    "grade": "D",
    "reason": "3 strong malicious-code signal(s): threat-process-download-exec, threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:41:10.234099+00:00",
+   "scanned_at": "2026-11-30T02:40:54.644876+00:00",
    "version": "2.6.1"
   },
   {
@@ -1842,7 +1835,7 @@
    "entry_id": "notion-databases",
    "grade": "D",
    "reason": "3 strong malicious-code signal(s): threat-process-download-exec, threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:22.133628+00:00",
+   "scanned_at": "2026-11-30T02:40:05.507974+00:00",
    "version": "2.6.1"
   },
   {
@@ -1853,7 +1846,7 @@
    "entry_id": "npm-registry",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:33.238034+00:00",
+   "scanned_at": "2026-11-30T02:40:13.586019+00:00",
    "version": "2.1.0"
   },
   {
@@ -1862,7 +1855,7 @@
    "entry_id": "ntfy",
    "grade": "A",
    "reason": "clean across all scanners that ran, 37 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:10.114306+00:00",
+   "scanned_at": "2026-11-30T02:39:50.793227+00:00",
    "version": ""
   },
   {
@@ -1871,7 +1864,7 @@
    "entry_id": "nutritionix",
    "grade": "A",
    "reason": "clean across all scanners that ran, 46 package(s) checked",
-   "scanned_at": "2026-11-23T02:42:46.403170+00:00",
+   "scanned_at": "2026-11-30T02:43:24.228313+00:00",
    "version": "0.1.1"
   },
   {
@@ -1880,7 +1873,7 @@
    "entry_id": "obsidian",
    "grade": "A",
    "reason": "clean across all scanners that ran, 5 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:11.557440+00:00",
+   "scanned_at": "2026-11-30T02:40:53.639484+00:00",
    "version": "2.0.1"
   },
   {
@@ -1889,7 +1882,7 @@
    "entry_id": "onedrive",
    "grade": "A",
    "reason": "clean across all scanners that ran, 205 package(s) checked; 7 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:21.927672+00:00",
+   "scanned_at": "2026-11-30T02:40:03.736584+00:00",
    "version": "0.182.2"
   },
   {
@@ -1898,7 +1891,7 @@
    "entry_id": "open-meteo",
    "grade": "?",
    "reason": "not yet assessed: no repository to clone",
-   "scanned_at": "2026-11-23T02:42:54.508847+00:00",
+   "scanned_at": "2026-11-30T02:43:15.399457+00:00",
    "version": "0.6.1"
   },
   {
@@ -1906,8 +1899,8 @@
    "ecosystem": "pypi",
    "entry_id": "openai-api",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 68 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:19.218674+00:00",
+   "reason": "clean across all scanners that ran, 67 package(s) checked; 1 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:41:01.786286+00:00",
    "version": "0.1.4"
   },
   {
@@ -1915,14 +1908,14 @@
     "CRITICAL": 3,
     "HIGH": 30,
     "LOW": 9,
-    "MEDIUM": 19,
-    "UNKNOWN": 88
+    "MEDIUM": 21,
+    "UNKNOWN": 89
    },
    "ecosystem": "go",
    "entry_id": "openstreetmap",
    "grade": "D",
    "reason": "3 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:30.428260+00:00",
+   "scanned_at": "2026-11-30T02:43:32.623142+00:00",
    "version": "v0.1.2"
   },
   {
@@ -1934,7 +1927,7 @@
    "entry_id": "openweathermap",
    "grade": "C",
    "reason": "0 critical, 2 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:01.820612+00:00",
+   "scanned_at": "2026-11-30T02:41:17.340183+00:00",
    "version": "0.1.3"
   },
   {
@@ -1943,7 +1936,7 @@
    "entry_id": "oura",
    "grade": "A",
    "reason": "clean across all scanners that ran, 40 package(s) checked",
-   "scanned_at": "2026-11-23T02:42:49.389682+00:00",
+   "scanned_at": "2026-11-30T02:43:14.071743+00:00",
    "version": "0.1.3"
   },
   {
@@ -1952,7 +1945,7 @@
    "entry_id": "outlook",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because pywin32>=306 has no wheels with a matc",
-   "scanned_at": "2026-11-23T02:41:22.521157+00:00",
+   "scanned_at": "2026-11-30T02:41:06.519768+00:00",
    "version": "0.1.1"
   },
   {
@@ -1965,7 +1958,7 @@
    "entry_id": "paypal",
    "grade": "C",
    "reason": "0 critical, 12 high, 8 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:00.160409+00:00",
+   "scanned_at": "2026-11-30T02:40:41.713058+00:00",
    "version": "1.8.1"
   },
   {
@@ -1974,7 +1967,7 @@
    "entry_id": "peloton",
    "grade": "A",
    "reason": "clean across all scanners that ran, 95 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:41.977998+00:00",
+   "scanned_at": "2026-11-30T02:40:23.474121+00:00",
    "version": "1.0.1"
   },
   {
@@ -1983,7 +1976,7 @@
    "entry_id": "penpot",
    "grade": "A",
    "reason": "clean across all scanners that ran, 56 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:05.439677+00:00",
+   "scanned_at": "2026-11-30T02:42:05.552147+00:00",
    "version": "0.1.2"
   },
   {
@@ -1994,7 +1987,7 @@
    "entry_id": "perplexity",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:18.920768+00:00",
+   "scanned_at": "2026-11-30T02:41:01.819073+00:00",
    "version": "1.3.0"
   },
   {
@@ -2005,7 +1998,7 @@
    "entry_id": "pexels",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:52.647047+00:00",
+   "scanned_at": "2026-11-30T02:39:29.905023+00:00",
    "version": "1.0.2"
   },
   {
@@ -2014,7 +2007,7 @@
    "entry_id": "pgvector",
    "grade": "A",
    "reason": "clean across all scanners that ran, 30 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:32.499058+00:00",
+   "scanned_at": "2026-11-30T02:43:31.743056+00:00",
    "version": ""
   },
   {
@@ -2026,7 +2019,7 @@
    "entry_id": "philips-hue",
    "grade": "C",
    "reason": "0 critical, 2 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:28.761556+00:00",
+   "scanned_at": "2026-11-30T02:43:31.391671+00:00",
    "version": "d4aafaf"
   },
   {
@@ -2037,7 +2030,7 @@
    "entry_id": "photoshop",
    "grade": "C",
    "reason": "0 critical, 3 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:02.933417+00:00",
+   "scanned_at": "2026-11-30T02:41:22.045723+00:00",
    "version": "0.1.14"
   },
   {
@@ -2046,7 +2039,7 @@
    "entry_id": "pinecone",
    "grade": "A",
    "reason": "clean across all scanners that ran, 94 package(s) checked",
-   "scanned_at": "2026-11-23T02:43:30.399795+00:00",
+   "scanned_at": "2026-11-30T02:41:20.764905+00:00",
    "version": "0.4.0"
   },
   {
@@ -2060,7 +2053,7 @@
    "entry_id": "pipedrive",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:39:52.598219+00:00",
+   "scanned_at": "2026-11-30T02:39:30.234507+00:00",
    "version": "7ebefcf05f34"
   },
   {
@@ -2071,7 +2064,7 @@
    "entry_id": "plausible",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:01.275465+00:00",
+   "scanned_at": "2026-11-30T02:39:38.016990+00:00",
    "version": "0.1.1"
   },
   {
@@ -2080,13 +2073,13 @@
    "entry_id": "playwright",
    "grade": "A",
    "reason": "clean across all scanners that ran, 3 package(s) checked",
-   "scanned_at": "2026-11-23T02:41:19.177848+00:00",
+   "scanned_at": "2026-11-30T02:41:01.118700+00:00",
    "version": "0.0.85"
   },
   {
    "cve_counts": {
     "CRITICAL": 5,
-    "HIGH": 104,
+    "HIGH": 108,
     "LOW": 32,
     "MEDIUM": 109,
     "UNKNOWN": 2
@@ -2095,7 +2088,7 @@
    "entry_id": "plex",
    "grade": "D",
    "reason": "5 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:42:57.826745+00:00",
+   "scanned_at": "2026-11-30T02:43:21.767817+00:00",
    "version": "1.5.0"
   },
   {
@@ -2104,7 +2097,7 @@
    "entry_id": "podcast-index",
    "grade": "A",
    "reason": "clean across all scanners that ran, 5 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:33.235899+00:00",
+   "scanned_at": "2026-11-30T02:43:21.931708+00:00",
    "version": "2.0.1"
   },
   {
@@ -2115,7 +2108,7 @@
    "entry_id": "posteverywhere-hub",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:58.099147+00:00",
+   "scanned_at": "2026-11-30T02:41:15.582673+00:00",
    "version": "1.14.2"
   },
   {
@@ -2124,7 +2117,7 @@
    "entry_id": "postgres",
    "grade": "?",
    "reason": "not yet assessed: uv resolve: error: No solution found when resolving dependencies\n  cause: Because there is no version of pglast==7.2.0 a",
-   "scanned_at": "2026-11-23T02:39:40.701700+00:00",
+   "scanned_at": "2026-11-30T02:39:15.556260+00:00",
    "version": "0.3.0"
   },
   {
@@ -2133,7 +2126,7 @@
    "entry_id": "posthog",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:00.376004+00:00",
+   "scanned_at": "2026-11-30T02:39:39.890529+00:00",
    "version": "0.16.5"
   },
   {
@@ -2147,7 +2140,7 @@
    "entry_id": "postman",
    "grade": "D",
    "reason": "6 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:35.960421+00:00",
+   "scanned_at": "2026-11-30T02:40:16.356065+00:00",
    "version": "2.15.0"
   },
   {
@@ -2159,7 +2152,7 @@
    "entry_id": "postmark",
    "grade": "C",
    "reason": "0 critical, 8 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:48.395831+00:00",
+   "scanned_at": "2026-11-30T02:40:31.356922+00:00",
    "version": "2.1.1"
   },
   {
@@ -2167,8 +2160,8 @@
    "ecosystem": "pypi",
    "entry_id": "prometheus",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 67 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:44.958788+00:00",
+   "reason": "clean across all scanners that ran, 66 package(s) checked; 2 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:01.645923+00:00",
    "version": "1.6.2"
   },
   {
@@ -2177,7 +2170,7 @@
    "entry_id": "pubmed",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:42:49.676592+00:00",
+   "scanned_at": "2026-11-30T02:42:55.359587+00:00",
    "version": ""
   },
   {
@@ -2189,7 +2182,7 @@
    "entry_id": "puppeteer",
    "grade": "C",
    "reason": "0 critical, 10 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:54.087059+00:00",
+   "scanned_at": "2026-11-30T02:39:33.654257+00:00",
    "version": "2025.5.12"
   },
   {
@@ -2198,7 +2191,7 @@
    "entry_id": "pushover",
    "grade": "A",
    "reason": "clean across all scanners that ran, 7 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:17.604248+00:00",
+   "scanned_at": "2026-11-30T02:39:51.142038+00:00",
    "version": "2.0.0"
   },
   {
@@ -2206,8 +2199,8 @@
    "ecosystem": "pypi",
    "entry_id": "pypi",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 74 package(s) checked; 5 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:44.174767+00:00",
+   "reason": "clean across all scanners that ran, 73 package(s) checked; 5 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:11.729205+00:00",
    "version": "4.0.1"
   },
   {
@@ -2220,21 +2213,21 @@
    "entry_id": "qdrant",
    "grade": "D",
    "reason": "3 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:29.300586+00:00",
+   "scanned_at": "2026-11-30T02:43:32.895560+00:00",
    "version": "0.8.1"
   },
   {
    "cve_counts": {
-    "CRITICAL": 1,
-    "HIGH": 16,
-    "LOW": 4,
-    "MEDIUM": 25
+    "CRITICAL": 4,
+    "HIGH": 36,
+    "LOW": 8,
+    "MEDIUM": 55
    },
    "ecosystem": "git",
    "entry_id": "quickbooks-online",
    "grade": "D",
-   "reason": "1 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:28.727617+00:00",
+   "reason": "4 critical CVE(s) with a fix available",
+   "scanned_at": "2026-11-30T02:43:26.390387+00:00",
    "version": ""
   },
   {
@@ -2247,7 +2240,7 @@
    "entry_id": "railway",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available; 1 strong malicious-code signal(s): threat-process-download-exec",
-   "scanned_at": "2026-11-23T02:43:33.530245+00:00",
+   "scanned_at": "2026-11-30T02:43:30.425510+00:00",
    "version": "5.71.0"
   },
   {
@@ -2256,7 +2249,7 @@
    "entry_id": "raindrop",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:41:12.165760+00:00",
+   "scanned_at": "2026-11-30T02:40:55.593583+00:00",
    "version": "0.16.6"
   },
   {
@@ -2265,7 +2258,7 @@
    "entry_id": "rakuten",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation",
-   "scanned_at": "2026-11-23T02:41:24.146129+00:00",
+   "scanned_at": "2026-11-30T02:41:06.350289+00:00",
    "version": "1.3.0"
   },
   {
@@ -2279,7 +2272,7 @@
    "entry_id": "ramp",
    "grade": "C",
    "reason": "6 critical, 16 high, 14 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:48.510813+00:00",
+   "scanned_at": "2026-11-30T02:43:11.358175+00:00",
    "version": "b31c0b4"
   },
   {
@@ -2288,7 +2281,7 @@
    "entry_id": "readwise",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:41:13.187644+00:00",
+   "scanned_at": "2026-11-30T02:40:55.677210+00:00",
    "version": "0.16.6"
   },
   {
@@ -2297,7 +2290,7 @@
    "entry_id": "readwise-reader",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:51.145198+00:00",
+   "scanned_at": "2026-11-30T02:40:33.355078+00:00",
    "version": "0.16.6"
   },
   {
@@ -2306,7 +2299,7 @@
    "entry_id": "reddit",
    "grade": "A",
    "reason": "clean across all scanners that ran, 30 package(s) checked; 2 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:26.908715+00:00",
+   "scanned_at": "2026-11-30T02:43:27.803023+00:00",
    "version": "0.2.1"
   },
   {
@@ -2315,7 +2308,7 @@
    "entry_id": "redis",
    "grade": "A",
    "reason": "clean across all scanners that ran, 54 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:59.827311+00:00",
+   "scanned_at": "2026-11-30T02:39:37.334511+00:00",
    "version": "0.5.1"
   },
   {
@@ -2324,7 +2317,7 @@
    "entry_id": "redis-stack",
    "grade": "?",
    "reason": "not yet assessed: no repository to clone",
-   "scanned_at": "2026-11-23T02:42:55.253009+00:00",
+   "scanned_at": "2026-11-30T02:43:16.923456+00:00",
    "version": ""
   },
   {
@@ -2333,7 +2326,7 @@
    "entry_id": "reminders-macos",
    "grade": "A",
    "reason": "clean across all scanners that ran, 115 package(s) checked; 9 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:14.503713+00:00",
+   "scanned_at": "2026-11-30T02:40:59.778114+00:00",
    "version": "1.6.2"
   },
   {
@@ -2344,7 +2337,7 @@
    "entry_id": "replicate",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:56.071477+00:00",
+   "scanned_at": "2026-11-30T02:39:32.317783+00:00",
    "version": "0.9.0"
   },
   {
@@ -2356,7 +2349,7 @@
    "entry_id": "resend",
    "grade": "C",
    "reason": "0 critical, 7 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:50.775878+00:00",
+   "scanned_at": "2026-11-30T02:40:31.270989+00:00",
    "version": "2.28.1"
   },
   {
@@ -2367,7 +2360,7 @@
    "entry_id": "revolut-business",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:57.226227+00:00",
+   "scanned_at": "2026-11-30T02:40:38.568187+00:00",
    "version": "0.1.6"
   },
   {
@@ -2376,7 +2369,7 @@
    "entry_id": "ring",
    "grade": "?",
    "reason": "not yet assessed: git clone: fatal: could not read Username for 'https://github.com': No such device or address",
-   "scanned_at": "2026-11-23T02:42:56.973615+00:00",
+   "scanned_at": "2026-11-30T02:43:18.762929+00:00",
    "version": ""
   },
   {
@@ -2388,7 +2381,7 @@
    "entry_id": "roam-research",
    "grade": "C",
    "reason": "0 critical, 11 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:15.165480+00:00",
+   "scanned_at": "2026-11-30T02:40:58.667546+00:00",
    "version": "5.1.0"
   },
   {
@@ -2397,7 +2390,7 @@
    "entry_id": "robinhood",
    "grade": "?",
    "reason": "not yet assessed: no repository to clone",
-   "scanned_at": "2026-11-23T02:42:48.105949+00:00",
+   "scanned_at": "2026-11-30T02:42:29.142170+00:00",
    "version": ""
   },
   {
@@ -2412,7 +2405,7 @@
    "entry_id": "rocket-chat",
    "grade": "D",
    "reason": "1 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:06.314522+00:00",
+   "scanned_at": "2026-11-30T02:43:21.195667+00:00",
    "version": "ghcr.io/enyonee/rocketchat-mcp:latest"
   },
   {
@@ -2425,7 +2418,7 @@
    "entry_id": "rss-atom-json-feed-generic",
    "grade": "C",
    "reason": "0 critical, 6 high, 5 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:28.078601+00:00",
+   "scanned_at": "2026-11-30T02:43:23.888117+00:00",
    "version": "v1.8.0"
   },
   {
@@ -2439,7 +2432,7 @@
    "entry_id": "salesforce-dx",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:26.399224+00:00",
+   "scanned_at": "2026-11-30T02:40:02.855266+00:00",
    "version": "0.30.15"
   },
   {
@@ -2453,7 +2446,7 @@
    "entry_id": "samsung-smartthings",
    "grade": "C",
    "reason": "4 critical, 32 high, 23 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:05.704983+00:00",
+   "scanned_at": "2026-11-30T02:41:19.388406+00:00",
    "version": ""
   },
   {
@@ -2467,7 +2460,7 @@
    "entry_id": "sendgrid",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:40:31.064651+00:00",
+   "scanned_at": "2026-11-30T02:40:11.035950+00:00",
    "version": "aafb827"
   },
   {
@@ -2476,7 +2469,7 @@
    "entry_id": "sentry",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:42:56.791555+00:00",
+   "scanned_at": "2026-11-30T02:43:16.923087+00:00",
    "version": "0.49.0"
   },
   {
@@ -2485,7 +2478,7 @@
    "entry_id": "sequential-thinking",
    "grade": "A",
    "reason": "clean across all scanners that ran, 5 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:48.828835+00:00",
+   "scanned_at": "2026-11-30T02:39:24.553702+00:00",
    "version": "2.1.1"
   },
   {
@@ -2493,8 +2486,8 @@
    "ecosystem": "pypi",
    "entry_id": "servicenow",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 65 package(s) checked",
-   "scanned_at": "2026-11-23T02:41:23.102580+00:00",
+   "reason": "clean across all scanners that ran, 64 package(s) checked",
+   "scanned_at": "2026-11-30T02:41:07.002911+00:00",
    "version": "0.1.1"
   },
   {
@@ -2506,7 +2499,7 @@
    "entry_id": "shell",
    "grade": "C",
    "reason": "0 critical, 2 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:39.512857+00:00",
+   "scanned_at": "2026-11-30T02:39:14.679203+00:00",
    "version": "v1.1.1"
   },
   {
@@ -2515,7 +2508,7 @@
    "entry_id": "signal",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:41:20.391708+00:00",
+   "scanned_at": "2026-11-30T02:41:04.440414+00:00",
    "version": "3c5c82bdd63c"
   },
   {
@@ -2527,7 +2520,7 @@
    "entry_id": "slack",
    "grade": "C",
    "reason": "0 critical, 3 high, 2 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:39:49.922875+00:00",
+   "scanned_at": "2026-11-30T02:39:27.208294+00:00",
    "version": "2025.4.25"
   },
   {
@@ -2541,7 +2534,7 @@
    "entry_id": "snowflake-1",
    "grade": "D",
    "reason": "7 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:32.337859+00:00",
+   "scanned_at": "2026-11-30T02:42:00.130285+00:00",
    "version": "1.4.2"
   },
   {
@@ -2555,7 +2548,7 @@
    "entry_id": "sonos-1",
    "grade": "C",
    "reason": "5 critical, 17 high, 14 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:42.111721+00:00",
+   "scanned_at": "2026-11-30T02:42:32.327285+00:00",
    "version": "d2a532d3277c"
   },
   {
@@ -2566,7 +2559,7 @@
    "entry_id": "sourcegraph",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:33.308626+00:00",
+   "scanned_at": "2026-11-30T02:40:14.011260+00:00",
    "version": "1.4.2"
   },
   {
@@ -2575,7 +2568,7 @@
    "entry_id": "splitwise",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:42:49.064978+00:00",
+   "scanned_at": "2026-11-30T02:43:05.515133+00:00",
    "version": "b171aa9"
   },
   {
@@ -2586,7 +2579,7 @@
    "entry_id": "spotify",
    "grade": "C",
    "reason": "0 critical, 0 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:18.107597+00:00",
+   "scanned_at": "2026-11-30T02:43:20.724949+00:00",
    "version": ""
   },
   {
@@ -2595,7 +2588,7 @@
    "entry_id": "sqlite",
    "grade": "A",
    "reason": "clean across all scanners that ran, 37 package(s) checked",
-   "scanned_at": "2026-11-23T02:39:41.401385+00:00",
+   "scanned_at": "2026-11-30T02:39:15.441430+00:00",
    "version": "2025.4.25"
   },
   {
@@ -2606,7 +2599,7 @@
    "entry_id": "square",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:26.439702+00:00",
+   "scanned_at": "2026-11-30T02:41:07.785413+00:00",
    "version": "0.1.2"
   },
   {
@@ -2618,7 +2611,7 @@
    "entry_id": "stability-ai",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-process-download-exec",
-   "scanned_at": "2026-11-23T02:40:01.713270+00:00",
+   "scanned_at": "2026-11-30T02:39:37.879396+00:00",
    "version": "0.2.0"
   },
   {
@@ -2627,7 +2620,7 @@
    "entry_id": "statsig",
    "grade": "A",
    "reason": "clean across all scanners that ran, 34 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:22.092587+00:00",
+   "scanned_at": "2026-11-30T02:41:05.476190+00:00",
    "version": "1.0.0"
   },
   {
@@ -2641,7 +2634,7 @@
    "entry_id": "steam",
    "grade": "D",
    "reason": "3 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:27.266580+00:00",
+   "scanned_at": "2026-11-30T02:43:24.074605+00:00",
    "version": "ghcr.io/dsp/mcp-server-steam:0.2.2"
   },
   {
@@ -2652,7 +2645,7 @@
    "entry_id": "strava",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:41.300894+00:00",
+   "scanned_at": "2026-11-30T02:40:23.858567+00:00",
    "version": "1.2.1"
   },
   {
@@ -2661,7 +2654,7 @@
    "entry_id": "stripe",
    "grade": "A",
    "reason": "clean across all scanners that ran, 94 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:57.143126+00:00",
+   "scanned_at": "2026-11-30T02:40:38.702376+00:00",
    "version": "0.3.4"
   },
   {
@@ -2673,7 +2666,7 @@
    "entry_id": "substack",
    "grade": "C",
    "reason": "0 critical, 8 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:52.530217+00:00",
+   "scanned_at": "2026-11-30T02:40:33.042837+00:00",
    "version": "1.3.2"
   },
   {
@@ -2682,7 +2675,7 @@
    "entry_id": "supabase",
    "grade": "A",
    "reason": "clean across all scanners that ran, 79 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:30.954730+00:00",
+   "scanned_at": "2026-11-30T02:43:16.054164+00:00",
    "version": "0.4"
   },
   {
@@ -2691,7 +2684,7 @@
    "entry_id": "tableau",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:02.314416+00:00",
+   "scanned_at": "2026-11-30T02:39:40.799805+00:00",
    "version": "0.16.6"
   },
   {
@@ -2702,7 +2695,7 @@
    "entry_id": "tableau-self-hosted",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:07.147816+00:00",
+   "scanned_at": "2026-11-30T02:39:46.252668+00:00",
    "version": "6.0.4"
   },
   {
@@ -2714,32 +2707,30 @@
    "entry_id": "tavily",
    "grade": "C",
    "reason": "0 critical, 7 high, 6 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:19.434819+00:00",
+   "scanned_at": "2026-11-30T02:41:02.892362+00:00",
    "version": "0.2.22"
   },
   {
    "cve_counts": {
-    "CRITICAL": 14,
-    "HIGH": 35,
-    "MEDIUM": 37,
-    "UNKNOWN": 73
+    "CRITICAL": 13,
+    "HIGH": 34,
+    "MEDIUM": 38,
+    "UNKNOWN": 74
    },
    "ecosystem": "go",
    "entry_id": "telegram",
    "grade": "C",
-   "reason": "14 critical, 35 high, 37 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:29.003240+00:00",
+   "reason": "13 critical, 34 high, 38 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:24.788826+00:00",
    "version": "52d7991146a5"
   },
   {
-   "cve_counts": {
-    "UNKNOWN": 2
-   },
+   "cve_counts": {},
    "ecosystem": "go",
    "entry_id": "terraform",
-   "grade": "B",
-   "reason": "0 medium, 2 low CVE(s) only",
-   "scanned_at": "2026-11-23T02:39:39.864200+00:00",
+   "grade": "A",
+   "reason": "clean across all scanners that ran, 74 package(s) checked",
+   "scanned_at": "2026-11-30T02:39:14.648066+00:00",
    "version": "v1.4.1"
   },
   {
@@ -2753,7 +2744,7 @@
    "entry_id": "tesla",
    "grade": "D",
    "reason": "15 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:43:29.587121+00:00",
+   "scanned_at": "2026-11-30T02:43:30.125106+00:00",
    "version": ""
   },
   {
@@ -2767,7 +2758,7 @@
    "entry_id": "tiktok",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:07.343531+00:00",
+   "scanned_at": "2026-11-30T02:40:49.809737+00:00",
    "version": "7b98fd6"
   },
   {
@@ -2776,7 +2767,7 @@
    "entry_id": "time",
    "grade": "A",
    "reason": "clean across all scanners that ran, 31 package(s) checked",
-   "scanned_at": "2026-11-23T02:39:53.013348+00:00",
+   "scanned_at": "2026-11-30T02:39:15.429148+00:00",
    "version": "2026.11.11"
   },
   {
@@ -2790,7 +2781,7 @@
    "entry_id": "tl-dv-hub",
    "grade": "D",
    "reason": "4 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:39:50.851431+00:00",
+   "scanned_at": "2026-11-30T02:39:27.617987+00:00",
    "version": "846483e2f7c4"
   },
   {
@@ -2802,7 +2793,7 @@
    "entry_id": "todoist",
    "grade": "C",
    "reason": "0 critical, 4 high, 3 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:17.319444+00:00",
+   "scanned_at": "2026-11-30T02:41:00.253605+00:00",
    "version": "0.2.5"
   },
   {
@@ -2811,7 +2802,7 @@
    "entry_id": "toggl",
    "grade": "A",
    "reason": "clean across all scanners that ran, 35 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:52.339220+00:00",
+   "scanned_at": "2026-11-30T02:40:34.772459+00:00",
    "version": "0.1.8.2"
   },
   {
@@ -2820,7 +2811,7 @@
    "entry_id": "tp-link-kasa",
    "grade": "A",
    "reason": "clean across all scanners that ran, 105 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:44.489668+00:00",
+   "scanned_at": "2026-11-30T02:40:26.407584+00:00",
    "version": "0.2.0"
   },
   {
@@ -2831,7 +2822,7 @@
    "entry_id": "trello",
    "grade": "D",
    "reason": "1 strong malicious-code signal(s): threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:41:17.073550+00:00",
+   "scanned_at": "2026-11-30T02:40:59.481343+00:00",
    "version": "1.8.1"
   },
   {
@@ -2842,18 +2833,19 @@
    "entry_id": "tripit",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:02.583971+00:00",
+   "scanned_at": "2026-11-30T02:41:18.340803+00:00",
    "version": "0.3.1"
   },
   {
    "cve_counts": {
-    "MEDIUM": 1
+    "HIGH": 1,
+    "MEDIUM": 2
    },
    "ecosystem": "npm",
    "entry_id": "turbopuffer",
-   "grade": "?",
-   "reason": "partially scanned, not graded: osv-scanner: Scanning dir <work-dir>\nFailed to resolve gitignore for <work-dir>: Rel: ca",
-   "scanned_at": "2026-11-23T02:42:53.307817+00:00",
+   "grade": "C",
+   "reason": "0 critical, 1 high, 2 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:43:18.466999+00:00",
    "version": "2.7.0"
   },
   {
@@ -2862,7 +2854,7 @@
    "entry_id": "turso-libsql",
    "grade": "A",
    "reason": "clean across all scanners that ran, 40 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:23.702289+00:00",
+   "scanned_at": "2026-11-30T02:40:04.681486+00:00",
    "version": "0.0.11"
   },
   {
@@ -2876,7 +2868,7 @@
    "entry_id": "twilio-sms",
    "grade": "D",
    "reason": "5 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:22.359146+00:00",
+   "scanned_at": "2026-11-30T02:41:07.270918+00:00",
    "version": "5bff3758bd6c"
   },
   {
@@ -2885,7 +2877,7 @@
    "entry_id": "typesense",
    "grade": "A",
    "reason": "clean across all scanners that ran, 110 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:49.961433+00:00",
+   "scanned_at": "2026-11-30T02:43:12.260744+00:00",
    "version": "1.1.0"
   },
   {
@@ -2896,16 +2888,16 @@
    "entry_id": "uber",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:05.456909+00:00",
+   "scanned_at": "2026-11-30T02:41:19.141162+00:00",
    "version": "1.0.2"
   },
   {
    "cve_counts": {},
    "ecosystem": "npm",
    "entry_id": "uber-eats",
-   "grade": "?",
-   "reason": "partially scanned, not graded: osv-scanner: Scanning dir <work-dir>\nFailed to resolve gitignore for <work-dir>: Rel: can't ",
-   "scanned_at": "2026-11-23T02:43:32.399600+00:00",
+   "grade": "A",
+   "reason": "clean across all scanners that ran, 6 package(s) checked",
+   "scanned_at": "2026-11-30T02:43:22.269834+00:00",
    "version": "0.2.1"
   },
   {
@@ -2914,7 +2906,7 @@
    "entry_id": "umami",
    "grade": "A",
    "reason": "clean across all scanners that ran, 93 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:40:03.455788+00:00",
+   "scanned_at": "2026-11-30T02:39:42.216787+00:00",
    "version": "1.1.0"
   },
   {
@@ -2923,7 +2915,7 @@
    "entry_id": "unity",
    "grade": "?",
    "reason": "not yet assessed: no repository to clone",
-   "scanned_at": "2026-11-23T02:41:25.583072+00:00",
+   "scanned_at": "2026-11-30T02:41:10.055752+00:00",
    "version": ""
   },
   {
@@ -2932,7 +2924,7 @@
    "entry_id": "unsplash",
    "grade": "A",
    "reason": "clean across all scanners that ran, 93 package(s) checked; 3 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:56.363175+00:00",
+   "scanned_at": "2026-11-30T02:39:34.770945+00:00",
    "version": "1.0.2"
   },
   {
@@ -2945,7 +2937,7 @@
    "entry_id": "vercel",
    "grade": "C",
    "reason": "0 critical, 3 high, 2 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:13.857087+00:00",
+   "scanned_at": "2026-11-30T02:39:52.298113+00:00",
    "version": ""
   },
   {
@@ -2959,7 +2951,7 @@
    "entry_id": "wahoo-systm",
    "grade": "C",
    "reason": "19 critical, 57 high, 72 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:02.530156+00:00",
+   "scanned_at": "2026-11-30T02:41:18.648056+00:00",
    "version": "773ad0d73866"
   },
   {
@@ -2973,7 +2965,7 @@
    "entry_id": "walmart",
    "grade": "D",
    "reason": "5 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:02.522645+00:00",
+   "scanned_at": "2026-11-30T02:40:43.758621+00:00",
    "version": ""
   },
   {
@@ -2982,7 +2974,7 @@
    "entry_id": "waze",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:43:35.075365+00:00",
+   "scanned_at": "2026-11-30T02:43:22.603823+00:00",
    "version": ""
   },
   {
@@ -2991,7 +2983,7 @@
    "entry_id": "weather-gov-noaa-weather-mcp",
    "grade": "A",
    "reason": "clean across all scanners that ran, 159 package(s) checked; 7 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:06.596272+00:00",
+   "scanned_at": "2026-11-30T02:41:22.140350+00:00",
    "version": "1.35.12"
   },
   {
@@ -3000,7 +2992,7 @@
    "entry_id": "weaviate",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:42:48.910978+00:00",
+   "scanned_at": "2026-11-30T02:42:09.549069+00:00",
    "version": "0.16.6"
   },
   {
@@ -3008,14 +3000,14 @@
    "ecosystem": "pypi",
    "entry_id": "weibo",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 66 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:24.125287+00:00",
+   "reason": "clean across all scanners that ran, 65 package(s) checked; 1 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:29.041933+00:00",
    "version": "1.3.4"
   },
   {
    "cve_counts": {
-    "CRITICAL": 20,
-    "HIGH": 50,
+    "CRITICAL": 19,
+    "HIGH": 49,
     "LOW": 5,
     "MEDIUM": 60,
     "UNKNOWN": 91
@@ -3023,8 +3015,8 @@
    "ecosystem": "git",
    "entry_id": "whatsapp",
    "grade": "C",
-   "reason": "20 critical, 50 high, 60 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:24.369253+00:00",
+   "reason": "19 critical, 49 high, 60 medium CVE(s)",
+   "scanned_at": "2026-11-30T02:41:07.697695+00:00",
    "version": "7d6a06dcdce1"
   },
   {
@@ -3032,8 +3024,8 @@
    "ecosystem": "pypi",
    "entry_id": "whisper-local-whisper-cpp",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 63 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:39:42.786498+00:00",
+   "reason": "clean across all scanners that ran, 62 package(s) checked; 1 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:39:17.928871+00:00",
    "version": "1.1.3"
   },
   {
@@ -3044,7 +3036,7 @@
    "entry_id": "whoop",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:43:29.142471+00:00",
+   "scanned_at": "2026-11-30T02:43:18.947869+00:00",
    "version": "0.0.5"
   },
   {
@@ -3053,7 +3045,7 @@
    "entry_id": "wikipedia",
    "grade": "A",
    "reason": "clean across all scanners that ran, 37 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:21.202251+00:00",
+   "scanned_at": "2026-11-30T02:41:03.319178+00:00",
    "version": "0.3.1"
   },
   {
@@ -3068,7 +3060,7 @@
    "entry_id": "wise",
    "grade": "C",
    "reason": "16 critical, 58 high, 49 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:52.433300+00:00",
+   "scanned_at": "2026-11-30T02:43:12.725924+00:00",
    "version": "71615eb"
   },
   {
@@ -3082,7 +3074,7 @@
    "entry_id": "withings",
    "grade": "C",
    "reason": "1 critical, 44 high, 38 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:24.145007+00:00",
+   "scanned_at": "2026-11-30T02:40:05.691126+00:00",
    "version": "e18650965463"
   },
   {
@@ -3091,7 +3083,7 @@
    "entry_id": "wolfram-alpha",
    "grade": "A",
    "reason": "clean across all scanners that ran, 37 package(s) checked; 1 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:42:56.122272+00:00",
+   "scanned_at": "2026-11-30T02:43:22.904671+00:00",
    "version": "0.2.1"
   },
   {
@@ -3105,7 +3097,7 @@
    "entry_id": "woocommerce",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:41:02.761098+00:00",
+   "scanned_at": "2026-11-30T02:40:44.945299+00:00",
    "version": ""
   },
   {
@@ -3116,7 +3108,7 @@
    "entry_id": "world-news-api",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:44:17.493721+00:00",
+   "scanned_at": "2026-11-30T02:43:21.651383+00:00",
    "version": "1.0.0"
   },
   {
@@ -3127,7 +3119,7 @@
    "entry_id": "x-twitter",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:59.093797+00:00",
+   "scanned_at": "2026-11-30T02:41:15.110420+00:00",
    "version": "0.1.1"
   },
   {
@@ -3138,7 +3130,7 @@
    "entry_id": "xero",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:12.912732+00:00",
+   "scanned_at": "2026-11-30T02:40:50.906585+00:00",
    "version": "0.0.18"
   },
   {
@@ -3147,7 +3139,7 @@
    "entry_id": "xiaomi-mi-home",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:43:28.605607+00:00",
+   "scanned_at": "2026-11-30T02:43:24.106598+00:00",
    "version": ""
   },
   {
@@ -3156,7 +3148,7 @@
    "entry_id": "ynab",
    "grade": "A",
    "reason": "clean across all scanners that ran, 102 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:41:00.718988+00:00",
+   "scanned_at": "2026-11-30T02:40:41.431776+00:00",
    "version": "0.8.0"
   },
   {
@@ -3167,7 +3159,7 @@
    "entry_id": "youtube-1",
    "grade": "C",
    "reason": "0 critical, 0 high, 4 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:42:00.833329+00:00",
+   "scanned_at": "2026-11-30T02:41:16.434002+00:00",
    "version": "1.0.2"
   },
   {
@@ -3176,7 +3168,7 @@
    "entry_id": "zapier-hub",
    "grade": "D",
    "reason": "2 strong malicious-code signal(s): threat-runtime-obfuscation, threat-runtime-obfuscation-base64exec",
-   "scanned_at": "2026-11-23T02:40:49.647494+00:00",
+   "scanned_at": "2026-11-30T02:40:28.957701+00:00",
    "version": "0.16.6"
   },
   {
@@ -3190,7 +3182,7 @@
    "entry_id": "zendesk",
    "grade": "C",
    "reason": "6 critical, 29 high, 31 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:24.377001+00:00",
+   "scanned_at": "2026-11-30T02:41:07.319946+00:00",
    "version": "806d1ca734b4"
   },
   {
@@ -3201,7 +3193,7 @@
    "entry_id": "zeplin",
    "grade": "C",
    "reason": "0 critical, 1 high, 0 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:40:27.998516+00:00",
+   "scanned_at": "2026-11-30T02:40:08.159643+00:00",
    "version": "1.0.6"
   },
   {
@@ -3209,8 +3201,8 @@
    "ecosystem": "pypi",
    "entry_id": "zilliz-cloud",
    "grade": "A",
-   "reason": "clean across all scanners that ran, 66 package(s) checked; 4 capability note(s) listed, none concerning",
-   "scanned_at": "2026-11-23T02:43:29.122502+00:00",
+   "reason": "clean across all scanners that ran, 65 package(s) checked; 4 capability note(s) listed, none concerning",
+   "scanned_at": "2026-11-30T02:43:32.355968+00:00",
    "version": "1.0.0"
   },
   {
@@ -3222,7 +3214,7 @@
    "entry_id": "zoho-crm",
    "grade": "C",
    "reason": "0 critical, 11 high, 8 medium CVE(s)",
-   "scanned_at": "2026-11-23T02:41:22.977851+00:00",
+   "scanned_at": "2026-11-30T02:41:06.977511+00:00",
    "version": "c34151723df2"
   },
   {
@@ -3236,7 +3228,7 @@
    "entry_id": "zoom",
    "grade": "D",
    "reason": "4 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:39:50.723096+00:00",
+   "scanned_at": "2026-11-30T02:39:27.114784+00:00",
    "version": "771471e48c5a"
   },
   {
@@ -3245,7 +3237,7 @@
    "entry_id": "zulip",
    "grade": "?",
    "reason": "not yet assessed: osv-scanner: Scanning dir <work-dir>\nNo package sources found, --help for usage information.",
-   "scanned_at": "2026-11-23T02:41:21.746989+00:00",
+   "scanned_at": "2026-11-30T02:41:04.698382+00:00",
    "version": "72327e76a54a"
   },
   {
@@ -3259,30 +3251,30 @@
    "entry_id": "zwift-workout-generator",
    "grade": "D",
    "reason": "2 critical CVE(s) with a fix available",
-   "scanned_at": "2026-11-23T02:42:58.042676+00:00",
+   "scanned_at": "2026-11-30T02:43:20.048265+00:00",
    "version": ""
   }
  ],
  "meta": {
   "connectors": 300,
-  "generated_at": "2026-11-25T08:15:41+00:00",
+  "generated_at": "2026-11-30T15:59:09+00:00",
   "grade_counts": {
-   "?": 34,
-   "A": 84,
-   "B": 4,
+   "?": 32,
+   "A": 87,
+   "B": 3,
    "C": 104,
    "D": 74
   },
   "scanner": {
    "databases": {
     "trivy-db": {
-     "DownloadedAt": "2026-11-23T02:39:18.651556386Z",
-     "UpdatedAt": "2026-11-23T01:05:17.578400694Z",
+     "DownloadedAt": "2026-11-30T02:39:13.323317073Z",
+     "UpdatedAt": "2026-11-30T01:09:37.996428235Z",
      "Version": 2
     },
     "trivy-java-db": {
-     "DownloadedAt": "2026-11-23T02:39:38.404700019Z",
-     "UpdatedAt": "2026-11-23T00:59:57.07158813Z",
+     "DownloadedAt": "2026-11-28T15:47:59.343160842Z",
+     "UpdatedAt": "2026-11-28T00:57:53.322898531Z",
      "Version": 1
     }
    },
