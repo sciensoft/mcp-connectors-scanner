@@ -40,12 +40,13 @@ podman run --rm --init --name "$NAME" \
   -e SCAN_INTERVAL_HOURS=0 \
   -e SCAN_CONCURRENCY="$CONCURRENCY" \
   -e SCAN_WORK_DIR=/work -e SCAN_OUT_DIR=/out \
+  -e GUARDDOG_TOP_PACKAGES_CACHE_LOCATION=/home/scanner \
   -e SCAN_FEED_URL="${SCAN_FEED_URL:-http://mcp-server:8080/internal/scanner/catalog}" \
   -e SCAN_FEED_TOKEN="$SCAN_FEED_TOKEN" \
   -e SCANNER_API_TOKEN="$SCANNER_API_TOKEN" \
   -e SCANNER_API_ADDR=127.0.0.1:9091 \
   -e SCANNER_DATABASE_URL="postgres://scanner:${SCANNER_DB_PASSWORD}@mcp-db:5432/scanner?sslmode=disable" \
-  "$IMAGE"
+  "$IMAGE" sh -c 'cp -n /usr/local/lib/python3.12/site-packages/guarddog/analyzer/metadata/resources/top_*.json /home/scanner/ && exec python3 -m engine.main'
 
 # Tidy up after the sweep. Rebuilding the scanner image leaves untagged older layers
 # behind, and the container disk once reached 96% full because of them. This removes

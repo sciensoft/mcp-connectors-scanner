@@ -107,12 +107,13 @@ define RUN_SCANNER
 	  -e SCAN_INTERVAL_HOURS="$${SCAN_INTERVAL_HOURS:-168}" \
 	  -e SCAN_CONCURRENCY="$${SCAN_CONCURRENCY:-32}" \
 	  -e SCAN_WORK_DIR=/work -e SCAN_OUT_DIR=/out \
+	  -e GUARDDOG_TOP_PACKAGES_CACHE_LOCATION=/home/scanner \
 	  -e SCAN_FEED_URL="$${SCAN_FEED_URL:-http://mcp-server:8080/internal/scanner/catalog}" \
 	  -e SCAN_FEED_TOKEN="$$SCAN_FEED_TOKEN" \
 	  -e SCANNER_API_TOKEN="$$SCANNER_API_TOKEN" \
 	  -e SCANNER_API_ADDR=:9090 \
 	  -e SCANNER_DATABASE_URL="postgres://scanner:$$SCANNER_DB_PASSWORD@$${SCANNER_PG_HOST:-mcp-db}:5432/scanner?sslmode=disable" \
-	  $(IMAGE) > /dev/null
+	  $(IMAGE) sh -c 'cp -n /usr/local/lib/python3.12/site-packages/guarddog/analyzer/metadata/resources/top_*.json /home/scanner/ && exec python3 -m engine.main' > /dev/null
 endef
 
 up:

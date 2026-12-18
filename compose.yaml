@@ -75,6 +75,16 @@ services:
       # Connectors scanned at once, and the per-registry limit (default 5 each).
       SCAN_CONCURRENCY: ${SCAN_CONCURRENCY:-32}
       HOME: /home/scanner
+      # GuardDog refreshes its popular-package lists every 30 days by writing next to its
+      # own code, which crashes on this read-only root filesystem. Keep them on the
+      # writable cache volume instead.
+      GUARDDOG_TOP_PACKAGES_CACHE_LOCATION: /home/scanner
+    # Seed the GuardDog lists primed at image build into the cache volume. cp -n never
+    # overwrites a copy GuardDog has already refreshed.
+    command:
+      - sh
+      - -c
+      - cp -n /usr/local/lib/python3.12/site-packages/guarddog/analyzer/metadata/resources/top_*.json /home/scanner/ && exec python3 -m engine.main
     read_only: true
     user: "10002:10002"
     tmpfs:
